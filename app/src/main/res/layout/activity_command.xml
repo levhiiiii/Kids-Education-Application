@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E1"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/rootLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- SCORE -->
+        <TextView
+            android:id="@+id/scoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_learn_title"
+            android:fontFamily="@font/baloo2_extrabold"
+            android:gravity="center"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:text="Score: 0"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- CARTOON IMAGE -->
+        <ImageView
+            android:id="@+id/cartoonView"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone" />
+
+        <!-- QUESTION CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_home_card"
+            android:elevation="4dp"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:id="@+id/aiOutput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/baloo2_semibold"
+                android:gravity="center"
+                android:text="Question will appear here"
+                android:textColor="#3F51B5"
+                android:textSize="20sp" />
+
+        </LinearLayout>
+
+        <!-- OPTIONS CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_home_card"
+            android:elevation="4dp"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp">
+
+            <RadioGroup
+                android:id="@+id/optionsGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RadioButton
+                    android:id="@+id/option1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_back_button"
+                    android:fontFamily="@font/baloo2_medium"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:textColor="#333333"
+                    android:textSize="17sp" />
+
+                <RadioButton
+                    android:id="@+id/option2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_back_button"
+                    android:fontFamily="@font/baloo2_medium"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:textColor="#333333"
+                    android:textSize="17sp" />
+
+                <RadioButton
+                    android:id="@+id/option3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_back_button"
+                    android:fontFamily="@font/baloo2_medium"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:textColor="#333333"
+                    android:textSize="17sp" />
+
+                <RadioButton
+                    android:id="@+id/option4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_back_button"
+                    android:fontFamily="@font/baloo2_medium"
+                    android:padding="12dp"
+                    android:textColor="#333333"
+                    android:textSize="17sp" />
+
+            </RadioGroup>
+
+        </LinearLayout>
+
+        <!-- NEXT BUTTON -->
+        <TextView
+            android:id="@+id/generateButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_continue_button"
+            android:fontFamily="@font/baloo2_extrabold"
+            android:gravity="center"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp"
+            android:text="Next Question"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp" />
+
+    </LinearLayout>
+
+</ScrollView>

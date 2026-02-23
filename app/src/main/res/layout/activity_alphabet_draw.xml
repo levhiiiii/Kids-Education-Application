@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/color3"
+    tools:context=".AlphabetDrawActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Top bar: Back button + Title Banner + Panda -->
+        <LinearLayout
+            android:id="@+id/topBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="8dp">
+
+            <!-- Back button -->
+            <ImageView
+                android:id="@+id/btnBackArrow"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_back_circle"
+                android:elevation="4dp"
+                android:padding="10dp"
+                android:src="@android:drawable/ic_media_previous"
+                android:contentDescription="Go back"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- Title banner -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="10dp"
+                android:background="@drawable/bg_draw_title_banner"
+                android:elevation="4dp"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="8dp"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <TextView
+                    android:id="@+id/txtTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Draw Alphabet"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/baloo2_extrabold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Trace the letter!"
+                    android:textSize="11sp"
+                    android:textColor="#FFF8E1"
+                    android:fontFamily="@font/baloo2_medium" />
+
+            </LinearLayout>
+
+            <!-- Panda mascot -->
+            <ImageView
+                android:id="@+id/imgPanda"
+                android:layout_width="52dp"
+                android:layout_height="48dp"
+                android:src="@drawable/panda3"
+                android:scaleType="fitCenter"
+                android:contentDescription="Panda mascot" />
+
+        </LinearLayout>
+
+        <!-- Canvas area with frosted glass frame -->
+        <FrameLayout
+            android:id="@+id/canvasContainer"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/bg_canvas_frame"
+            android:elevation="6dp"
+            android:clipToPadding="false"
+            android:clipChildren="false">
+
+            <!-- Big letter as background guide -->
+            <TextView
+                android:id="@+id/txtBigLetter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="250sp"
+                android:textColor="#E0E0E0"
+                android:layout_gravity="center"
+                android:fontFamily="@font/baloo2_extrabold" />
+
+            <!-- Drawing canvas on top -->
+            <com.example.kidseducationalapp.DrawingView
+                android:id="@+id/drawingView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent" />
+
+        </FrameLayout>
+
+        <!-- Color tools in frosted glass card -->
+        <LinearLayout
+            android:id="@+id/toolsCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/bg_home_card"
+            android:elevation="6dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingVertical="10dp"
+            android:paddingHorizontal="12dp">
+
+            <View
+                android:id="@+id/btnRed"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/bg_color_button_red"
+                android:elevation="3dp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <View
+                android:id="@+id/btnBlue"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/bg_color_button_blue"
+                android:elevation="3dp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <View
+                android:id="@+id/btnGreen"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/bg_color_button_green"
+                android:elevation="3dp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- Divider -->
+            <View
+                android:layout_width="1.5dp"
+                android:layout_height="30dp"
+                android:layout_marginHorizontal="10dp"
+                android:background="#40000000" />
+
+            <Button
+                android:id="@+id/btnEraser"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_tool_button"
+                android:text="🧽"
+                android:textSize="20sp"
+                android:elevation="2dp"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:padding="4dp" />
+
+        </LinearLayout>
+
+        <!-- Navigation buttons -->
+        <LinearLayout
+            android:id="@+id/navBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:paddingHorizontal="24dp"
+            android:paddingBottom="14dp"
+            android:paddingTop="4dp">
+
+            <Button
+                android:id="@+id/btnPrev"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_draw_nav_button"
+                android:text="Back"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:fontFamily="@font/baloo2_semibold"
+                android:elevation="4dp" />
+
+            <Button
+                android:id="@+id/btnNext"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_draw_button"
+                android:text="Next"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:fontFamily="@font/baloo2_semibold"
+                android:elevation="4dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

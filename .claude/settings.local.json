@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"c:/Users/Purvesh/Desktop/KidsEducationalApp/KidsEducationalApp\" checkout -- \"app/src/main/res/mipmap-hdpi/ic_launcher.png\" \"app/src/main/res/mipmap-mdpi/ic_launcher.png\" \"app/src/main/res/mipmap-xhdpi/ic_launcher.png\" \"app/src/main/res/mipmap-xxhdpi/ic_launcher.png\" \"app/src/main/res/mipmap-xxxhdpi/ic_launcher.png\")",
+      "Bash(echo:*)",
+      "Bash(JAVA_HOME=\"/c/Program Files/Android/Android Studio/jbr\" ./gradlew:*)",
+      "Bash(\"/c/Users/Purvesh/AppData/Local/Android/Sdk/platform-tools/adb.exe\" devices)",
+      "Bash(\"/c/Users/Purvesh/AppData/Local/Android/Sdk/platform-tools/adb.exe\" -s emulator-5554 install -r \"c:/Users/Purvesh/Desktop/KidsEducationalApp/KidsEducationalApp/app/build/outputs/apk/release/app-release.apk\")",
+      "Bash(\"/c/Users/Purvesh/AppData/Local/Android/Sdk/platform-tools/adb.exe\" -s emulator-5554 shell am start -n com.example.kidseducationalapp/.MainActivity)",
+      "Bash(curl:*)",
+      "WebFetch(domain:generativelanguage.googleapis.com)"
+    ]
+  }
+}

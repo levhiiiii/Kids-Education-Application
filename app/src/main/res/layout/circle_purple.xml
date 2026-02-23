@@ -1,0 +1,20 @@
+<!-- res/drawable/circle_purple.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Rich purple gradient for a vibrant kid-friendly look -->
+    <gradient
+        android:startColor="#9C27B0"
+        android:endColor="#6A1B9A"
+        android:angle="135" />
+
+    <!-- Subtle border for definition -->
+    <stroke
+        android:width="2dp"
+        android:color="#40FFFFFF" />
+
+    <size
+        android:width="56dp"
+        android:height="56dp" />
+
+</shape>

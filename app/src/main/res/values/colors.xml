@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg_main">#F6F7FB</color>
+
+    <color name="alphabet_start">#4CAF50</color>
+    <color name="alphabet_end">#2E7D32</color>
+
+    <color name="number_start">#9C27B0</color>
+    <color name="number_end">#673AB7</color>
+
+    <color name="shape_start">#2196F3</color>
+    <color name="shape_end">#0D47A1</color>
+
+    <color name="fill_start">#FF9800</color>
+    <color name="fill_end">#F57C00</color>
+
+
+
+        <!-- 🌟 Background Colors -->
+        <color name="kidsBackground">#FFF9C4</color>      <!-- Soft pastel yellow for main screen -->
+        <color name="kidsCardBackgroundStart">#FFD700</color> <!-- Gold -->
+        <color name="kidsCardBackgroundEnd">#FFA500</color>   <!-- Orange gradient end -->
+
+        <!-- 🎨 Buttons -->
+        <color name="kidsButtonDefaultStart">#00BFFF</color>  <!-- DeepSkyBlue -->
+        <color name="kidsButtonDefaultEnd">#1E90FF</color>    <!-- DodgerBlue -->
+        <color name="kidsButtonDefaultBorder">#00008B</color> <!-- DarkBlue border -->
+
+        <color name="kidsButtonPressedStart">#FF69B4</color>  <!-- HotPink -->
+        <color name="kidsButtonPressedEnd">#FF1493</color>    <!-- DeepPink -->
+        <color name="kidsButtonPressedBorder">#C71585</color> <!-- DarkPink border -->
+
+        <!-- 🖍 Text Colors -->
+        <color name="kidsTextPrimary">#000000</color>   <!-- Black text for readability -->
+        <color name="kidsTextSecondary">#FFFFFF</color> <!-- White text for buttons -->
+
+        <!-- 🌈 Extra Fun Colors for Cards or Highlights -->
+        <color name="kidsRed">#FF6347</color>          <!-- Tomato Red -->
+        <color name="kidsGreen">#32CD32</color>        <!-- Lime Green -->
+        <color name="kidsBlue">#1E90FF</color>         <!-- Dodger Blue -->
+        <color name="kidsPurple">#9370DB</color>       <!-- Medium Purple -->
+        <color name="kidsOrange">#FFA500</color>       <!-- Orange -->
+        <color name="kidsPink">#FF69B4</color>         <!-- Hot Pink -->
+        <color name="kidsCyan">#00CED1</color>         <!-- Dark Turquoise -->
+
+
+
+
+
+
+
+</resources>

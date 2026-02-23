@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E1">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="24dp"
+            android:paddingBottom="24dp">
+
+            <!-- Top bar: Title banner + Panda -->
+            <LinearLayout
+                android:id="@+id/topBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="20dp">
+
+                <!-- Title banner -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/bg_puzzle_title"
+                    android:elevation="4dp"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="10dp"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tvPuzzleTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Body Parts Puzzle"
+                        android:textSize="18sp"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/baloo2_extrabold" />
+
+                    <TextView
+                        android:id="@+id/tvPuzzleSubtitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Match the parts correctly!"
+                        android:textSize="11sp"
+                        android:textColor="#FFF8E1"
+                        android:fontFamily="@font/baloo2_medium" />
+
+                </LinearLayout>
+
+                <!-- Panda mascot -->
+                <ImageView
+                    android:id="@+id/imgPanda"
+                    android:layout_width="56dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/panda2"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="Panda mascot" />
+
+            </LinearLayout>
+
+            <!-- Drop Zone: Target placeholders in frosted glass card -->
+            <LinearLayout
+                android:id="@+id/dropZoneCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_puzzle_area"
+                android:elevation="6dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:paddingTop="16dp"
+                android:paddingBottom="12dp"
+                android:paddingHorizontal="8dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Drop Here"
+                    android:textSize="13sp"
+                    android:textColor="#FF5722"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/baloo2_semibold"
+                    android:layout_marginBottom="10dp" />
+
+                <!-- Target placeholders row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/target1"
+                        android:layout_width="72dp"
+                        android:layout_height="72dp"
+                        android:layout_margin="6dp"
+                        android:background="@drawable/bg_target_slot"
+                        android:padding="4dp"
+                        android:contentDescription="Drop Head Here" />
+
+                    <ImageView
+                        android:id="@+id/target2"
+                        android:layout_width="72dp"
+                        android:layout_height="72dp"
+                        android:layout_margin="6dp"
+                        android:background="@drawable/bg_target_slot"
+                        android:padding="4dp"
+                        android:contentDescription="Drop Eyes Here" />
+
+                    <ImageView
+                        android:id="@+id/target3"
+                        android:layout_width="72dp"
+                        android:layout_height="72dp"
+                        android:layout_margin="6dp"
+                        android:background="@drawable/bg_target_slot"
+                        android:padding="4dp"
+                        android:contentDescription="Drop Hands Here" />
+
+                    <ImageView
+                        android:id="@+id/target4"
+                        android:layout_width="72dp"
+                        android:layout_height="72dp"
+                        android:layout_margin="6dp"
+                        android:background="@drawable/bg_target_slot"
+                        android:padding="4dp"
+                        android:contentDescription="Drop Legs Here" />
+
+                </LinearLayout>
+
+                <!-- Labels row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/label1"
+                        android:layout_width="72dp"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="6dp"
+                        android:gravity="center"
+                        android:textStyle="bold"
+                        android:textSize="12sp"
+                        android:textColor="#E64A19"
+                        android:fontFamily="@font/baloo2_semibold"
+                        android:background="@drawable/bg_label_pill"
+                        android:paddingVertical="2dp"
+                        android:paddingHorizontal="4dp"
+                        android:visibility="invisible" />
+
+                    <TextView
+                        android:id="@+id/label2"
+                        android:layout_width="72dp"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="6dp"
+                        android:gravity="center"
+                        android:textStyle="bold"
+                        android:textSize="12sp"
+                        android:textColor="#E64A19"
+                        android:fontFamily="@font/baloo2_semibold"
+                        android:background="@drawable/bg_label_pill"
+                        android:paddingVertical="2dp"
+                        android:paddingHorizontal="4dp"
+                        android:visibility="invisible" />
+
+                    <TextView
+                        android:id="@+id/label3"
+                        android:layout_width="72dp"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="6dp"
+                        android:gravity="center"
+                        android:textStyle="bold"
+                        android:textSize="12sp"
+                        android:textColor="#E64A19"
+                        android:fontFamily="@font/baloo2_semibold"
+                        android:background="@drawable/bg_label_pill"
+                        android:paddingVertical="2dp"
+                        android:paddingHorizontal="4dp"
+                        android:visibility="invisible" />
+
+                    <TextView
+                        android:id="@+id/label4"
+                        android:layout_width="72dp"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="6dp"
+                        android:gravity="center"
+                        android:textStyle="bold"
+                        android:textSize="12sp"
+                        android:textColor="#E64A19"
+                        android:fontFamily="@font/baloo2_semibold"
+                        android:background="@drawable/bg_label_pill"
+                        android:paddingVertical="2dp"
+                        android:paddingHorizontal="4dp"
+                        android:visibility="invisible" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Drag Zone: Draggable body parts in frosted glass card -->
+            <LinearLayout
+                android:id="@+id/dragZoneCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_puzzle_area"
+                android:elevation="6dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:paddingTop="12dp"
+                android:paddingBottom="16dp"
+                android:paddingHorizontal="8dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Drag These"
+                    android:textSize="13sp"
+                    android:textColor="#FF9800"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/baloo2_semibold"
+                    android:layout_marginBottom="10dp" />
+
+                <!-- Draggable body parts row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/drag1"
+                        android:layout_width="72dp"
+                        android:layout_height="72dp"
+                        android:layout_margin="6dp"
+                        android:background="@drawable/bg_drag_piece"
+                        android:contentDescription="Drag Head"
+                        android:padding="8dp"
+                        android:src="@drawable/head" />
+
+                    <ImageView
+                        android:id="@+id/drag2"
+                        android:layout_width="72dp"
+                        android:layout_height="72dp"
+                        android:layout_margin="6dp"
+                        android:background="@drawable/bg_drag_piece"
+                        android:contentDescription="Drag Eyes"
+                        android:padding="8dp"
+                        android:src="@drawable/eyes" />
+
+                    <ImageView
+                        android:id="@+id/drag3"
+                        android:layout_width="72dp"
+                        android:layout_height="72dp"
+                        android:layout_margin="6dp"
+                        android:background="@drawable/bg_drag_piece"
+                        android:contentDescription="Drag Hands"
+                        android:padding="8dp"
+                        android:src="@drawable/hand" />
+
+                    <ImageView
+                        android:id="@+id/drag4"
+                        android:layout_width="72dp"
+                        android:layout_height="72dp"
+                        android:layout_margin="6dp"
+                        android:background="@drawable/bg_drag_piece"
+                        android:contentDescription="Drag Legs"
+                        android:padding="8dp"
+                        android:src="@drawable/legs" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Instruction bubble -->
+            <LinearLayout
+                android:id="@+id/instructionBubble"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_instruction_bubble"
+                android:elevation="4dp"
+                android:gravity="center"
+                android:paddingHorizontal="20dp"
+                android:paddingVertical="12dp">
+
+                <TextView
+                    android:id="@+id/tvInstructions"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Long press a body part and drag it to the correct spot!"
+                    android:textSize="14sp"
+                    android:textColor="#E65100"
+                    android:fontFamily="@font/baloo2_medium"
+                    android:gravity="center" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>

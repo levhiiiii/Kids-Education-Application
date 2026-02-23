@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/sky_blue">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="36dp"
+            android:paddingBottom="24dp">
+
+            <!-- Top bar: Back button + Title + Panda -->
+            <LinearLayout
+                android:id="@+id/topBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- Back button -->
+                <ImageView
+                    android:id="@+id/btnBackArrow"
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:background="@drawable/bg_back_circle"
+                    android:elevation="4dp"
+                    android:padding="10dp"
+                    android:src="@android:drawable/ic_media_previous"
+                    android:contentDescription="Go back"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <!-- Title banner -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="10dp"
+                    android:background="@drawable/bg_learn_title"
+                    android:elevation="4dp"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="10dp"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Kids Learn"
+                        android:textSize="18sp"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/baloo2_extrabold" />
+
+                    <TextView
+                        android:id="@+id/txtSubtitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Pick a topic to explore!"
+                        android:textSize="11sp"
+                        android:textColor="#FFF8E1"
+                        android:fontFamily="@font/baloo2_medium" />
+
+                </LinearLayout>
+
+                <!-- Panda mascot -->
+                <ImageView
+                    android:id="@+id/imgPanda"
+                    android:layout_width="56dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/panda2"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="Panda mascot" />
+
+            </LinearLayout>
+
+            <!-- Featured card: Alphabets, Fruits & Animals (full width) -->
+            <LinearLayout
+                android:id="@+id/cardAlpha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/bg_learn_card"
+                android:elevation="6dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:paddingTop="10dp"
+                android:paddingBottom="8dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="130dp"
+                    android:layout_marginHorizontal="12dp"
+                    android:src="@drawable/afa"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Alphabets, Fruits and Animals" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Alphabets, Fruits &amp; Animals"
+                    android:textSize="15sp"
+                    android:textColor="#E65100"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/baloo2_extrabold" />
+
+            </LinearLayout>
+
+            <!-- Row 2: Colors + Shapes -->
+            <LinearLayout
+                android:id="@+id/row2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <!-- Colors Card -->
+                <LinearLayout
+                    android:id="@+id/cardColor"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="7dp"
+                    android:background="@drawable/bg_learn_card"
+                    android:elevation="6dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="8dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="110dp"
+                        android:layout_marginHorizontal="10dp"
+                        android:src="@drawable/bfb"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Birds, Flowers, Body Parts" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="Colors &amp; More"
+                        android:textSize="14sp"
+                        android:textColor="#AD1457"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/baloo2_extrabold" />
+
+                </LinearLayout>
+
+                <!-- Shapes Card -->
+                <LinearLayout
+                    android:id="@+id/cardShape"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="7dp"
+                    android:background="@drawable/bg_learn_card"
+                    android:elevation="6dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="8dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="110dp"
+                        android:layout_marginHorizontal="10dp"
+                        android:src="@drawable/shapes"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Shapes" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="Shapes"
+                        android:textSize="14sp"
+                        android:textColor="#1565C0"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/baloo2_extrabold" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Row 3: Body Parts + Animals -->
+            <LinearLayout
+                android:id="@+id/row3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <!-- Body Parts Card -->
+                <LinearLayout
+                    android:id="@+id/cardBodyPart"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="7dp"
+                    android:background="@drawable/bg_learn_card"
+                    android:elevation="6dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="8dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="110dp"
+                        android:layout_marginHorizontal="10dp"
+                        android:src="@drawable/bodypart"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Body Parts" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="Body Parts"
+                        android:textSize="14sp"
+                        android:textColor="#6A1B9A"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/baloo2_extrabold" />
+
+                </LinearLayout>
+
+                <!-- Animals Card -->
+                <LinearLayout
+                    android:id="@+id/cardAnimal"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="7dp"
+                    android:background="@drawable/bg_learn_card"
+                    android:elevation="6dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="8dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="110dp"
+                        android:layout_marginHorizontal="10dp"
+                        android:src="@drawable/animals"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Animals" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="Animals"
+                        android:textSize="14sp"
+                        android:textColor="#2E7D32"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/baloo2_extrabold" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>

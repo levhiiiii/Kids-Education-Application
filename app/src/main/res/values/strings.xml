@@ -1,0 +1,31 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">KidsEducationalApp</string>
+    <string name="voice_animation">Voice animation</string>
+    <string name="click_to_continue">Click to Continue</string>
+    <string name="thank_you_for_downloading_me_please_click_to_continue">Thank you for downloading me! Please click to continue.</string>
+    <string name="hello_friend">Hello Friend!</string>
+    <string name="welcome_to_kids_educational_app">Welcome to Kids Educational App!</string>
+    <string name="learn_alphabet">Learn Alphabet</string>
+    <string name="enter_your_name">Enter Your Name</string>
+    <string name="commands">Commands</string>
+    <string name="command">Commands</string>
+    <string name="enter_your_child_name">Enter Your Name</string>
+    <string name="welcome_to_kids_educational">Welcome to Kids Educational App!</string>
+    <string name="learn_alphabets">Learn Alphabet</string>
+    <string name="welcome_home">Welcome Home!</string>
+    <string name="speak">Speak</string>
+    <string name="enter_your_kid_s_name">Enter Your Kid\'s Name!</string>
+    <string name="first_name">First Name</string>
+    <string name="todo">TODO</string>
+
+    <string name="action_continue">continue</string>
+    <string name="todo2">TODO</string>
+    <string name="actioncontinue">continue</string>
+    <string name="dot">...</string>
+    <string name="hello_friend1">Hello Friend!</string>
+    <string name="Continue">Continue</string>
+    <string name="welcome">Welcome!</string>
+    <string name="hey_thank_you_for_downloding_me">Hey! Thank You For DownloDing ME!!</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

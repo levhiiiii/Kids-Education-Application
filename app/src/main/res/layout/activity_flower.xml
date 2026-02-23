@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/sky_blue"
+    tools:context=".Flower">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="36dp"
+        android:paddingBottom="20dp">
+
+        <!-- Top bar: Back button + Title + Panda -->
+        <LinearLayout
+            android:id="@+id/topBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Back button -->
+            <ImageView
+                android:id="@+id/btnBack"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_back_circle"
+                android:elevation="4dp"
+                android:padding="10dp"
+                android:src="@android:drawable/ic_media_previous"
+                android:contentDescription="Go back"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- Title banner -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="10dp"
+                android:background="@drawable/bg_learn_title"
+                android:elevation="4dp"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Beautiful Flowers"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/baloo2_extrabold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tap the flower to hear it!"
+                    android:textSize="11sp"
+                    android:textColor="#FFF8E1"
+                    android:fontFamily="@font/baloo2_medium" />
+
+            </LinearLayout>
+
+            <!-- Panda mascot -->
+            <ImageView
+                android:id="@+id/imgPanda"
+                android:layout_width="56dp"
+                android:layout_height="50dp"
+                android:src="@drawable/panda2"
+                android:scaleType="fitCenter"
+                android:contentDescription="Panda mascot" />
+
+        </LinearLayout>
+
+        <!-- Flower name label -->
+        <TextView
+            android:id="@+id/txtFlowerName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_item_label"
+            android:elevation="4dp"
+            android:paddingHorizontal="32dp"
+            android:paddingVertical="6dp"
+            android:text="Rose"
+            android:textSize="26sp"
+            android:textColor="#AD1457"
+            android:textStyle="bold"
+            android:fontFamily="@font/baloo2_extrabold" />
+
+        <!-- Main image card -->
+        <LinearLayout
+            android:id="@+id/imageCard"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_image_card"
+            android:elevation="6dp"
+            android:gravity="center"
+            android:padding="12dp">
+
+            <ImageView
+                android:id="@+id/imageView1"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/ic_launcher_background"
+                android:contentDescription="Flower image" />
+
+        </LinearLayout>
+
+        <!-- Sound button -->
+        <ImageView
+            android:id="@+id/btnSound"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_sound_button"
+            android:elevation="4dp"
+            android:padding="14dp"
+            android:src="@android:drawable/ic_lock_silent_mode_off"
+            android:contentDescription="Play sound"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <!-- Navigation buttons -->
+        <LinearLayout
+            android:id="@+id/navButtons"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/prevBtn1"
+                android:layout_width="130dp"
+                android:layout_height="50dp"
+                android:background="@drawable/bg_nav_prev"
+                android:elevation="4dp"
+                android:text="Previous"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/baloo2_semibold" />
+
+            <View
+                android:layout_width="24dp"
+                android:layout_height="1dp" />
+
+            <Button
+                android:id="@+id/nextBtn2"
+                android:layout_width="130dp"
+                android:layout_height="50dp"
+                android:background="@drawable/bg_nav_next"
+                android:elevation="4dp"
+                android:text="Next"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/baloo2_semibold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

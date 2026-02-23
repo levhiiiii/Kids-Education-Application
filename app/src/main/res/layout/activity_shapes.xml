@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E1"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="36dp"
+        android:paddingBottom="24dp">
+
+        <!-- Top bar: Back button + Title -->
+        <LinearLayout
+            android:id="@+id/topBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Back button -->
+            <ImageView
+                android:id="@+id/btnBackArrow"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_back_circle"
+                android:elevation="4dp"
+                android:padding="10dp"
+                android:src="@drawable/ic_back"
+                android:contentDescription="Go back"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- Title banner -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="10dp"
+                android:background="@drawable/bg_learn_title"
+                android:elevation="4dp"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <TextView
+                    android:id="@+id/tvTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Learn Shapes"
+                    android:textSize="20sp"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/baloo2_extrabold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tap a shape to hear its name!"
+                    android:textSize="11sp"
+                    android:textColor="#FFF8E1"
+                    android:fontFamily="@font/baloo2_medium" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Row 1: Circle & Square -->
+        <LinearLayout
+            android:id="@+id/shapeRow1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="20dp">
+
+            <!-- Circle card -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_learn_card"
+                android:elevation="6dp"
+                android:padding="12dp"
+                android:layout_margin="8dp">
+
+                <ImageView
+                    android:id="@+id/btnCircle"
+                    android:layout_width="110dp"
+                    android:layout_height="110dp"
+                    android:src="@drawable/circle"
+                    android:background="@drawable/shape_bg"
+                    android:padding="10dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Circle"
+                    android:textSize="15sp"
+                    android:textColor="#FF6F00"
+                    android:fontFamily="@font/baloo2_semibold"
+                    android:layout_marginTop="6dp" />
+
+            </LinearLayout>
+
+            <!-- Square card -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_learn_card"
+                android:elevation="6dp"
+                android:padding="12dp"
+                android:layout_margin="8dp">
+
+                <ImageView
+                    android:id="@+id/btnSquare"
+                    android:layout_width="110dp"
+                    android:layout_height="110dp"
+                    android:src="@drawable/square"
+                    android:background="@drawable/shape_bg"
+                    android:padding="10dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Square"
+                    android:textSize="15sp"
+                    android:textColor="#FF6F00"
+                    android:fontFamily="@font/baloo2_semibold"
+                    android:layout_marginTop="6dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Row 2: Triangle & Rectangle -->
+        <LinearLayout
+            android:id="@+id/shapeRow2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="12dp">
+
+            <!-- Triangle card -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_learn_card"
+                android:elevation="6dp"
+                android:padding="12dp"
+                android:layout_margin="8dp">
+
+                <ImageView
+                    android:id="@+id/btnTriangle"
+                    android:layout_width="110dp"
+                    android:layout_height="110dp"
+                    android:src="@drawable/triangle"
+                    android:background="@drawable/shape_bg"
+                    android:padding="10dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Triangle"
+                    android:textSize="15sp"
+                    android:textColor="#FF6F00"
+                    android:fontFamily="@font/baloo2_semibold"
+                    android:layout_marginTop="6dp" />
+
+            </LinearLayout>
+
+            <!-- Rectangle card -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_learn_card"
+                android:elevation="6dp"
+                android:padding="12dp"
+                android:layout_margin="8dp">
+
+                <ImageView
+                    android:id="@+id/btnRectangle"
+                    android:layout_width="110dp"
+                    android:layout_height="110dp"
+                    android:src="@drawable/rectangle"
+                    android:background="@drawable/shape_bg"
+                    android:padding="10dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rectangle"
+                    android:textSize="15sp"
+                    android:textColor="#FF6F00"
+                    android:fontFamily="@font/baloo2_semibold"
+                    android:layout_marginTop="6dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Row 3: Diamond & Star -->
+        <LinearLayout
+            android:id="@+id/shapeRow3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="12dp">
+
+            <!-- Diamond card -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_learn_card"
+                android:elevation="6dp"
+                android:padding="12dp"
+                android:layout_margin="8dp">
+
+                <ImageView
+                    android:id="@+id/btndiamond"
+                    android:layout_width="110dp"
+                    android:layout_height="110dp"
+                    android:background="@drawable/diamond"
+                    android:padding="10dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Diamond"
+                    android:textSize="15sp"
+                    android:textColor="#FF6F00"
+                    android:fontFamily="@font/baloo2_semibold"
+                    android:layout_marginTop="6dp" />
+
+            </LinearLayout>
+
+            <!-- Star card -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_learn_card"
+                android:elevation="6dp"
+                android:padding="12dp"
+                android:layout_margin="8dp">
+
+                <ImageView
+                    android:id="@+id/btnstar"
+                    android:layout_width="110dp"
+                    android:layout_height="110dp"
+                    android:src="@drawable/star"
+                    android:background="@drawable/star_bg"
+                    android:padding="10dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Star"
+                    android:textSize="15sp"
+                    android:textColor="#FF6F00"
+                    android:fontFamily="@font/baloo2_semibold"
+                    android:layout_marginTop="6dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Draw Shapes Button -->
+        <TextView
+            android:id="@+id/btnDrawShape"
+            android:layout_width="220dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_continue_button"
+            android:elevation="6dp"
+            android:gravity="center"
+            android:text="Draw Shapes"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:fontFamily="@font/baloo2_extrabold"
+            android:clickable="true"
+            android:focusable="true" />
+
+    </LinearLayout>
+</ScrollView>

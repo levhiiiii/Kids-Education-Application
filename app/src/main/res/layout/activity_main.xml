@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/sky_blue"
+    tools:ignore="ExtraText">
+
+    <!-- Main content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Top section: App title badge -->
+        <LinearLayout
+            android:id="@+id/titleContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="60dp"
+            android:background="@drawable/bg_app_title"
+            android:paddingHorizontal="28dp"
+            android:paddingVertical="10dp"
+            android:elevation="6dp"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/txtAppTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kids Educational App"
+                android:textSize="22sp"
+                android:textColor="#4E342E"
+                android:textStyle="bold"
+                android:fontFamily="@font/baloo2_extrabold"
+                android:letterSpacing="0.03" />
+
+        </LinearLayout>
+
+        <!-- Spacer to push panda to center-bottom area -->
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Speech bubble above panda -->
+        <LinearLayout
+            android:id="@+id/speechBubble"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_speech_bubble"
+            android:elevation="4dp"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="12dp"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/txtWelcome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/hello_friend"
+                android:textSize="18sp"
+                android:textColor="#2E7D32"
+                android:textStyle="bold"
+                android:fontFamily="@font/baloo2_semibold" />
+
+            <TextView
+                android:id="@+id/txtSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/hey_thank_you_for_downloding_me"
+                android:textSize="13sp"
+                android:textColor="#555555"
+                android:fontFamily="@font/baloo2_medium"
+                android:gravity="center" />
+
+        </LinearLayout>
+
+        <!-- Panda mascot -->
+        <ImageView
+            android:id="@+id/imgPanda"
+            android:layout_width="240dp"
+            android:layout_height="200dp"
+            android:src="@drawable/panda2"
+            android:scaleType="fitCenter"
+            android:contentDescription="Panda mascot" />
+
+        <!-- Continue button -->
+        <Button
+            android:id="@+id/speakButton"
+            android:layout_width="220dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="60dp"
+            android:background="@drawable/bg_continue_button"
+            android:elevation="8dp"
+            android:text="Let\u0027s Go!"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/baloo2_extrabold"
+            android:letterSpacing="0.05" />
+
+    </LinearLayout>
+
+</FrameLayout>

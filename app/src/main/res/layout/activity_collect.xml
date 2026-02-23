@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/sky_blue">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="36dp"
+            android:paddingBottom="24dp">
+
+            <!-- Top bar: Back button + Title + Panda -->
+            <LinearLayout
+                android:id="@+id/topBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- Back button -->
+                <ImageView
+                    android:id="@+id/btnBackArrow"
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:background="@drawable/bg_back_circle"
+                    android:elevation="4dp"
+                    android:padding="10dp"
+                    android:src="@android:drawable/ic_media_previous"
+                    android:contentDescription="Go back"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <!-- Title banner -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="10dp"
+                    android:background="@drawable/bg_collect_title"
+                    android:elevation="4dp"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="10dp"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Collect Data"
+                        android:textSize="18sp"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/baloo2_extrabold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Upload an image to learn"
+                        android:textSize="11sp"
+                        android:textColor="#E3F2FD"
+                        android:fontFamily="@font/baloo2_medium" />
+
+                </LinearLayout>
+
+                <!-- Panda mascot -->
+                <ImageView
+                    android:id="@+id/imgPanda"
+                    android:layout_width="56dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/panda2"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="Panda mascot" />
+
+            </LinearLayout>
+
+            <!-- Image preview card -->
+            <LinearLayout
+                android:id="@+id/imageCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/bg_image_preview"
+                android:elevation="6dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="20dp">
+
+                <ImageView
+                    android:id="@+id/imageView"
+                    android:layout_width="200dp"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Selected image preview" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Image Preview"
+                    android:textSize="14sp"
+                    android:textColor="#1565C0"
+                    android:fontFamily="@font/baloo2_semibold" />
+
+            </LinearLayout>
+
+            <!-- Upload button -->
+            <Button
+                android:id="@+id/btnUpload"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginHorizontal="20dp"
+                android:text="Upload Image"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:fontFamily="@font/baloo2_extrabold"
+                android:background="@drawable/bg_upload_button"
+                android:elevation="6dp"
+                android:onClick="uploadImage" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>
